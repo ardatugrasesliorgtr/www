@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Google, güvenlik bahanesi adı altında telefonuna hangi uygulamayı kurabileceğine kendisi karar vermek istiyor. 5 dakikada Rekabet Kurumu&#39;na şikâyet ederek du...">
+<title>Google Telefonunu Ele Geçiriyor: Kölesi Olmana Az Kaldı · Arda Tuğra Sesli</title>
+<link rel="icon" href="../profile.png" type="image/png">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#content" data-i18n="skip">İçeriğe geç</a>
+<header class="topbar">
+  <button class="icon-btn burger" id="burger" type="button" aria-label="Menüyü aç" data-i18n-label="menu_open" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="../index.html">ATS</a>
+  <nav class="nav" id="sidebar">
+    <button class="icon-btn close-nav" id="closeNav" type="button" aria-label="Menüyü kapat" data-i18n-label="menu_close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <a class="nav-item" href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/></svg><span data-i18n="nav_home">Ana sayfa</span></a>
+    <a class="nav-item" href="../hakkimda.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span data-i18n="nav_about">Hakkımda</span></a>
+    <a class="nav-item nav-free" href="../yazilar/google-telefonunu-ele-geciriyor.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg><span>#freeandroid</span></a>
+    <a class="nav-item" href="../yazilar.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H12v16H5.5c-.8 0-1.5-.7-1.5-1.5v-13Z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H12v16h6.5c.8 0 1.5-.7 1.5-1.5v-13Z"/></svg><span data-i18n="nav_blog">Yazılar</span></a>
+    <a class="nav-item" href="../projelerim.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg><span data-i18n="nav_projects">Projelerim</span></a>
+    <a class="nav-item" href="../cihazlarim.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="12" height="9" rx="1.5"/><path d="M7 20h4"/><path d="M9 13v7"/><rect x="17" y="9" width="4.5" height="8" rx="1"/></svg><span data-i18n="nav_devices">Cihazlarım</span></a>
+    <button class="nav-item" id="donateBtn" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.1 2 4.5 5.6 4c2.1-.3 4 .8 6.4 3.3C14.4 4.8 16.3 3.7 18.4 4c3.6.5 5.2 4.1 3.6 7.7C19.5 16.4 12 21 12 21Z"/></svg><span data-i18n="nav_donate">Bağış</span></button>
+  </nav>
+  <div class="lang">
+    <button class="icon-btn" id="langBtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu" aria-label="Dil seç" data-i18n-label="lang_choose"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.7 3.8 6 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-6-3.8-9s1.3-6.3 3.8-9Z"/></svg></button>
+    <div class="menu" id="langMenu" role="menu" hidden>
+        <button class="menu-item" type="button" role="menuitemradio" aria-checked="true" data-lang="tr" lang="tr">Türkçe<svg class="check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"/></svg></button>
+        <button class="menu-item" type="button" role="menuitemradio" aria-checked="false" data-lang="en" lang="en">English<svg class="check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="scrim" id="scrim"></div>
+
+<main class="content" id="content">
+<a class="back" href="../yazilar.html"><svg class="chev-side" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 6-6 6 6 6"/></svg><span data-i18n="nav_blog">Yazılar</span></a>
+<article class="post" lang="tr">
+  <header class="post-head">
+    <h1>Google Telefonunu Ele Geçiriyor: Kölesi Olmana Az Kaldı</h1>
+    <time datetime="2026-11-26">26.11.2026</time>
+  </header>
+  <div class="prose">
+<div class="countdown">
+  <p class="countdown-lede">Telefonun senin olmaktan çıkmak üzere.</p>
+  <span class="countdown-number" data-deadline="2027-01-01T00:00:00Z">36</span>
+  <span class="countdown-label">kilitlenmeye gün kaldı</span>
+</div>
+
+<figure class="wide">
+  <img src="../assets/img/yazilar/freeandroid/kapak.svg" alt="Google telefonunu ele geçiriyor. Telefon ekranında: Uygulama kurulamadı, bu uygulamanın geliştiricisi Google'a kayıtlı değil." width="1200" height="630" />
+</figure>
+
+<p>Telefonunu sen aldın. Parasını sen ödedin. Ama yakında üzerine hangi uygulamayı kuracağına <strong>Google karar verecek.</strong></p>
+
+<p>Google bunu <strong>güvenlik bahanesi adı altında</strong> yapıyor. Gerçekte olan şu: Senin telefonunun anahtarı Google’ın cebine giriyor.</p>
+
+<h2 id="kısaca-ne-oluyor">Ne Oluyor?</h2>
+
+<ul>
+  <li>Bir uygulamayı yapan kişi <strong>Google’a kimliğini vermezse</strong>, o uygulama artık telefonuna <strong>kurulamayacak.</strong></li>
+  <li>Bu yalnızca Play Store için değil. İnternetten indirdiğin uygulamalar da, F-Droid gibi başka mağazalardaki uygulamalar da, arkadaşının yaptığı bir uygulama da bu kurala takılacak.</li>
+  <li>Sana sorulmayacak. Telefonuna gelen sessiz bir güncellemeyle olacak.</li>
+</ul>
+
+<figure>
+  <img src="../assets/img/yazilar/freeandroid/bugun-ve-2027.svg" alt="Bugün: APK'yi indir, kur, uygulama çalışır. Kilitlenmeden sonra: APK'yi indir, Google kaydı kontrol edilir, kayıtsızsa kurulamaz." width="1200" height="520" loading="lazy" />
+</figure>
+
+<p>Google’a kayıt olmak için uygulamayı yapan kişinin <strong>ücret ödemesi</strong>, <strong>kimliğini vermesi</strong> ve <strong>Google’ın şartlarını kabul etmesi</strong> gerekiyor. Buna para yetiremeyen, kimliğini vermek istemeyen ya da sadece hobi olarak uygulama yapan herkes dışarıda kalıyor.</p>
+
+<p>Türkiye’de telefondan gelen internet trafiğinin <strong>yaklaşık %74’ü</strong> Android’den geliyor. Yani bu, neredeyse hepimizi ilgilendiriyor.</p>
+
+<h2 id="google-i̇stersen-yine-kurarsın-diyor-gerçekten-öyle-mi">Google “İstersen yine kurarsın” Diyor. Gerçekten Öyle Mi?</h2>
+
+<p>Google, kayıtlı olmayan bir uygulamayı kurmak isteyenler için bir yol bıraktığını söylüyor. Ama bu yol bilerek <strong>o kadar zor</strong> yapılmış ki neredeyse kimse kullanamayacak:</p>
+
+<div class="trapdoor">
+<h3>Kayıtsız bir uygulamayı kurmak için</h3>
+<ol>
+<li>Ayarların içindeki gizli bir menüyü açmak için bir yere <strong>yedi kez</strong> dokun.</li>
+<li>Önüne çıkan korkutucu uyarıları tek tek geç.</li>
+<li>Telefonu yeniden başlat ve <strong>24 saat bekle.</strong></li>
+<li>Geri dön ve yine uyarıları onayla.</li>
+</ol>
+<p>Toplamda <strong>9 adım ve bir gün bekleme.</strong> Üstelik Google bu yolu istediği gün, sana sormadan kapatabilir.</p>
+</div>
+
+<p>Kendi telefonuna uygulama kurmak için kimseden izin almak zorunda olmamalısın.</p>
+
+<h2 id="ama-bu-güvenlik-için-diyorlar">“Ama bu güvenlik için” Diyorlar</h2>
+
+<p>Bu bir bahane. Kimlik istemek bir uygulamayı güvenli yapmaz. Kötü niyetli biri de kayıt olabilir. F-Droid’in hatırlattığı gibi, Google Play’in kendisinde bile defalarca zararlı uygulama çıktı.</p>
+
+<p>Bilgisayarına program kurarken kimseden izin almıyorsun. <strong>Telefon da senin cihazın.</strong></p>
+
+<h2 id="kimi-etkiliyor">Kimi Etkiliyor?</h2>
+
+<div class="impact-cards">
+<div class="impact-card">
+<h3>Seni</h3>
+<p>Android'i özgür olduğu için seçtin. Artık sadece Google'ın izin verdiği uygulamaları kurabileceksin.</p>
+</div>
+<div class="impact-card dev">
+<h3>Geliştiricileri</h3>
+<p>Bir öğrencinin/geliştiricinin ilk uygulaması bile Google'dan izin almadan kimsenin telefonuna kurulamayacak.</p>
+</div>
+<div class="impact-card gov">
+<h3>Hepimizi</h3>
+<p>Hangi uygulamanın yaşayacağına tek bir yabancı şirket kendi kafasına göre karar verecek.</p>
+</div>
+</div>
+
+<h2 id="şimdiye-kadar-neler-oldu">Şimdiye Kadar Neler Oldu?</h2>
+
+<figure>
+  <img src="../assets/img/yazilar/freeandroid/takvim.svg" alt="Ağustos 2025: plan duyuruldu. 8 Ocak 2026: Rekabet Kurulu soruşturma açtı. Şubat 2026: açık mektup. 19 Mart 2026: izinli kurma yolu açıklandı. 30 Eylül 2026: ilk aşama dört ülkede başladı. 1 Ocak 2027: kilitlenme." width="900" height="610" loading="lazy" />
+</figure>
+
+<p>En önemli gelişme Türkiye’den: <strong>Rekabet Kurulu, 8 Ocak 2026’da Google hakkında soruşturma açtı ve bu konu da soruşturmanın içinde.</strong> Yani dosya açık ve sesimizi duyurmanın tam zamanı.</p>
+
+<h2 id="kim-ne-diyor">Kim Ne Diyor?</h2>
+
+<div class="quote">
+<p>"Bu kural yürürlüğe girerse F-Droid'i ve diğer özgür uygulama kaynaklarını bugün bildiğimiz hâliyle bitirecek."</p>
+<cite>— <a href="https://f-droid.org/en/2025/09/29/google-developer-registration-decree.html">F-Droid</a></cite>
+</div>
+<div class="quote">
+<p>"Bir kapı kurarsanız, yetkilileri sevmedikleri şeyleri engellemek için onu kullanmaya davet edersiniz."</p>
+<cite>— <a href="https://www.eff.org/deeplinks/2025/11/application-gatekeeping-ever-expanding-pathway-internet-censorship">Electronic Frontier Foundation (EFF)</a></cite>
+</div>
+<div class="quote">
+<p>"Google'ın Apple'a özenmesi, Android'in açık mirasını yıkma tehdidi yaratıyor."</p>
+<cite>— <a href="https://arstechnica.com/gadgets/2026/03/with-developer-verification-googles-apple-envy-threatens-to-dismantle-androids-open-legacy/">Ars Technica</a></cite>
+</div>
+
+<p class="source-note">Alıntılar İngilizceden çevrilmiştir.</p>
+
+<h2 id="şikâyet-işe-yarar-mı">Şikâyet İşe Yarar Mı?</h2>
+
+<p>Evet. Rekabet Kurulu 2018’de Android yüzünden Google’a <strong>yaklaşık 93 milyon TL</strong> ceza kesti. Bugün de soruşturma açık. Senin şikâyetin, bu kuralın Türkiye’de gerçek insanları etkilediğini resmî olarak kayda geçiriyor.</p>
+
+<p><strong>Sadece <u>benim şikâyetimle mi duracak</u> deme. Herkes imzalıyor; damlaya damlaya göl olur.</strong></p>
+
+<h2 id="5-dakikada-rekabet-kurumuna-şikâyet-et">5 Dakikada Rekabet Kurumu’na Şikâyet Et</h2>
+
+<p>İhtiyacın olan tek şey <strong>e-Devlet şifren.</strong> Ücretsiz. İstersen adın gizli kalıyor.</p>
+
+<p><strong>1. Başvuru sayfasına gir.</strong> <a href="https://edevlet.rekabet.gov.tr/">edevlet.rekabet.gov.tr</a> adresine e-Devlet ile gir. <strong>“Rekabet İhlali Başvurularının Alınması”</strong>na tıkla.</p>
+
+<figure>
+  <img src="../assets/img/yazilar/freeandroid/adim-1.webp" alt="Rekabet Kurumu başvuru listesi; Rekabet İhlali Başvurularının Alınması bağlantısı okla gösteriliyor." width="1100" height="683" loading="lazy" />
+</figure>
+
+<p><strong>2. “Gerçek Kişi Tarafından”ı seç.</strong></p>
+
+<figure>
+  <img src="../assets/img/yazilar/freeandroid/adim-2.webp" alt="Başvuran türü seçimi; Gerçek Kişi Tarafından seçeneği okla gösteriliyor." width="1100" height="403" loading="lazy" />
+</figure>
+
+<p><strong>3. Bilgilerini doldur, aşağıdaki metni “Konu” kutusuna yapıştır ve Kaydet’e bas.</strong> Adın gizli kalsın istiyorsan <strong>“Başvuran Kimliğinin Gizli Tutulmasını Talep Ediyorum”</strong> kutusunu işaretle.</p>
+
+<figure>
+  <img src="../assets/img/yazilar/freeandroid/adim-3.webp" alt="Başvuru formu; Konu kutusu okla gösteriliyor." width="1100" height="734" loading="lazy" />
+  <figcaption>Görseldeki metin yalnızca örnek. Aşağıdaki metni kullan.</figcaption>
+</figure>
+
+<p>Köşeli parantezli satırı kendi örneğinle değiştir. Somut örnek içeren şikâyet daha çok işe yarıyor.</p>
+
+<div class="template">
+<div class="template-head"><button class="btn copy-btn" type="button" data-copy="sikayet-metni" data-done="Kopyalandı ✓">Metni kopyala</button></div>
+<div id="sikayet-metni">
+<p>Google'ın Android Geliştirici Doğrulama Programı hakkında şikayet</p>
+<p>Rekabet Kurumu Başkanlığı'na,</p>
+<p>Türkiye'de Android telefon kullanan bir tüketici olarak, Google'ın Android Geliştirici Doğrulama Programı (Android Developer Verification) hakkında şikayette bulunuyorum.</p>
+<p>Google, 2027'den itibaren sertifikalı Android cihazlarda yalnızca kendisine kayıtlı geliştiricilerin uygulamalarının kurulabileceğini duyurdu. Kural 30 Eylül 2026'da Brezilya, Endonezya, Singapur ve Tayland'da yürürlüğe girdi. Kayıt için geliştiricinin Google'a ücret ödemesi, resmi kimlik belgesi vermesi, uygulamalarının paket adlarını ve imzalama anahtarlarını bildirmesi ve Google'ın şartlarını kabul etmesi gerekiyor.</p>
+<p>Bu kural Türkiye'de uygulandığında:</p>
+<p>1. Google Play dışındaki uygulama mağazaları ve geliştiriciler, Google'ın onayına bağlı kalacak. Google, rakibi olan dağıtım kanalları üzerinde denetim kurmuş olacak.</p>
+<p>2. Kayıtsız bir uygulamayı kurmak isteyen kullanıcı geliştirici modunu açmak, cihazı yeniden başlatmak ve 24 saat beklemek zorunda kalacak. Bu adımlar alternatif mağazaları sıradan kullanıcı için fiilen kullanılamaz hale getiriyor.</p>
+<p>3. Kimliğini Google'a vermek istemeyen ya da ücret ödeyemeyen bağımsız geliştiriciler ve F-Droid gibi açık kaynak projeler kullanıcıya ulaşamayacak.</p>
+<p>[Kendi örneğiniz: Play dışından kullandığınız bir uygulamayı ve bu kuralın sizi nasıl etkileyeceğini bir iki cümleyle yazın.]</p>
+<p>Kurulunuzun 8 Ocak 2026 tarihli ve 26-01/2-M sayılı kararıyla açılan soruşturmanın bu programı da kapsadığını biliyorum. Bu şikayetin soruşturma kapsamında değerlendirilmesini ve programın Türkiye'de uygulanmasının 4054 sayılı Kanun'un 6. maddesi açısından incelenmesini saygılarımla arz ederim.</p>
+</div>
+</div>
+
+<p><strong>4. “Sonraki Sayfa”ya geç.</strong> Dosya eklemen gerekmiyor.</p>
+
+<figure>
+  <img src="../assets/img/yazilar/freeandroid/adim-4.webp" alt="Dosya ekleme adımı; Sonraki Sayfa düğmesi okla gösteriliyor." width="1100" height="524" loading="lazy" />
+</figure>
+
+<p><strong>5. Onay kutusunu işaretle ve “Onayla”ya bas.</strong> Dikkat: Kaydet tek başına yetmiyor. Başvuru <strong>Onayla</strong> ile tamamlanıyor.</p>
+
+<figure>
+  <img src="../assets/img/yazilar/freeandroid/adim-5.webp" alt="Onay ekranı; Onayla düğmesi okla gösteriliyor." width="1100" height="846" loading="lazy" />
+</figure>
+
+<p>Bitti. Kurum, uygun başvurulara 30 gün içinde dönüş yapıyor. ✊</p>
+
+<h2 id="başka-ne-yapabilirsin">Başka ne yapabilirsin?</h2>
+
+<ul>
+  <li>📣 <strong>Bu yazıyı paylaş.</strong> Kural gelmeden ne kadar çok kişi duyarsa o kadar iyi.</li>
+  <li>📲 <strong><a href="https://f-droid.org">F-Droid’i kur.</a></strong> Ücretsiz ve özgür uygulamaların bulunduğu bir mağaza. Ne kadar çok kişi kullanırsa kapatmak o kadar zorlaşır.</li>
+  <li>✍️ <strong><a href="https://www.change.org/p/stop-google-from-limiting-apk-file-usage/">İmza kampanyasına katıl.</a></strong> 100.000’den fazla kişi şimdiden imzaladı.</li>
+</ul>
+
+<div class="closing">
+<p>Telefonunu sen satın aldın.</p>
+<p>Üzerinde ne çalışacağına sen karar vermelisin.</p>
+</div>
+
+<p><strong>#freeandroid #AndroidAçıkKalsın #KeepAndroidOpen</strong></p>
+
+<hr />
+
+<p class="source-note">Bu yazı iki kampanyanın bilgilerine dayanır: Yusuf İpek'in <a href="https://ozgurandroid.yusufipek.me/">Android Açık Kalsın</a> sitesi (şikâyet metni ve başvuru ekran görüntüleri buradan alınmıştır; ilk görseldeki kişisel ad kırpılmıştır) ve <a href="https://keepandroidopen.org/tr/">Keep Android Open</a> (CC0). Geri sayım, Keep Android Open'ın kullandığı 1 Ocak 2027 tarihine göre hesaplanır.</p>
+
+<p><strong>Kaynaklar</strong></p>
+
+<ul>
+  <li><a href="https://keepandroidopen.org/tr/">Keep Android Open (Türkçe)</a></li>
+  <li><a href="https://ozgurandroid.yusufipek.me/">Android Açık Kalsın</a></li>
+  <li><a href="https://android-developers.googleblog.com/2026/06/android-developer-verification.html">Google’ın duyurusu</a></li>
+  <li><a href="https://android-developers.googleblog.com/2026/03/android-developer-verification.html">Google’ın izinli kurma yolu açıklaması (19 Mart 2026)</a></li>
+  <li><a href="https://developer.android.com/developer-verification/guides/faq">Google SSS</a></li>
+  <li><a href="https://f-droid.org/en/2026/02/24/open-letter-opposing-developer-verification.html">F-Droid açık mektubu</a></li>
+  <li><a href="https://gs.statcounter.com/os-market-share/mobile/turkey">StatCounter, Türkiye mobil işletim sistemi payları</a></li>
+  <li><a href="https://www.donanimhaber.com/rekabet-kurumu-ndan-google-a-android-sorusturmasi--201652">Rekabet Kurumu’ndan Google’a Android soruşturması (DonanımHaber)</a></li>
+  <li><a href="https://webrazzi.com/2018/09/20/rekabet-kurumu-googlea-93-milyon-tl-ceza-kesti/">Rekabet Kurumu Google’a 93 milyon TL ceza kesti (Webrazzi)</a></li>
+</ul>
+
+  </div>
+</article>
+
+</main>
+
+<footer class="footer">
+  <p class="verse"><span data-i18n="quran_text">Biz sizi Allah rızası için doyuruyoruz; sizden ne bir karşılık ne de bir teşekkür bekliyoruz.</span> <cite data-i18n="quran_ref">Kur&#x27;an 76:9</cite></p>
+  <div class="socials">
+        <a class="social" href="https://instagram.com/ardatugrasesliorgtr" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg></a>
+        <a class="social" href="https://youtube.com/@ardatugrasesli" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="6" width="19" height="12" rx="4"/><path d="m10.5 9.5 5 2.5-5 2.5v-5Z"/></svg></a>
+        <a class="social" href="https://github.com/ardatugrasesliorgtr" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+  </div>
+</footer>
+
+<dialog id="donateDialog" aria-labelledby="donateTitle">
+  <div class="dialog-inner">
+    <h2 id="donateTitle" data-i18n="donate_title">Bağış</h2>
+    <p data-i18n="donate_text">Benim ihtiyacım yok ama başkalarının var.</p>
+    <button class="btn" id="donateClose" type="button" data-i18n="donate_close">Kapat</button>
+  </div>
+</dialog>
+</body>
+</html>
