@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var LANGS = ['tr', 'en', 'ar', 'es', 'it', 'fr'];
+  var LANGS = ['tr', 'en'];
   var STORAGE_KEY = 'preferred_lang';
   var T = window.TRANSLATIONS || {};
   var body = document.body;
@@ -20,7 +20,6 @@
     if (LANGS.indexOf(lang) === -1 || !T[lang]) lang = 'tr';
     var dict = T[lang];
     document.documentElement.lang = lang;
-    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
 
     // Yalnızca textContent kullanılır; HTML hiçbir zaman yorumlanmaz.
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
@@ -105,5 +104,18 @@
   });
   dialog.addEventListener('click', function (e) {
     if (e.target === dialog && typeof dialog.close === 'function') dialog.close();
+  });
+
+  /* ---------- Metin kopyalama (yazılar) ---------- */
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    var target = document.getElementById(btn.getAttribute('data-copy'));
+    if (!target || !navigator.clipboard) { btn.hidden = true; return; }
+    var label = btn.textContent;
+    btn.addEventListener('click', function () {
+      navigator.clipboard.writeText(target.innerText.trim()).then(function () {
+        btn.textContent = btn.getAttribute('data-done') || label;
+        setTimeout(function () { btn.textContent = label; }, 2000);
+      });
+    });
   });
 })();

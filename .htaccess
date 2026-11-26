@@ -7,6 +7,9 @@
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 </IfModule>
 
+# Özel 404 sayfası
+ErrorDocument 404 /404.html
+
 # Klasör içeriğini listeleme
 Options -Indexes
 ServerSignature Off
