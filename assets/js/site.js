@@ -118,4 +118,11 @@
       });
     });
   });
+
+  /* ---------- Geri sayım (yazılar) ---------- */
+  document.querySelectorAll('[data-deadline]').forEach(function (el) {
+    var end = Date.parse(el.getAttribute('data-deadline'));
+    if (isNaN(end)) return;
+    el.textContent = String(Math.max(0, Math.ceil((end - Date.now()) / 86400000)));
+  });
 })();
