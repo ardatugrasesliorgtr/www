@@ -80,7 +80,12 @@ window.TRANSLATIONS = Object.freeze({
     "ach_btk": "Yapay Zekâ ile Web ve Mobil Uygulama Geliştirme",
     "ach_btk_meta": "Sertifika · BTK Akademi",
     "ach_btk_link": "Sertifikayı görüntüle",
-    "nf_term": "bash: cd: böyle bir dosya ya da dizin yok"
+    "nf_term": "bash: cd: böyle bir dosya ya da dizin yok",
+    "proj_inactive": "İlgilenmiyorum",
+    "cv_profile": "Profil",
+    "cv_projects": "Projeler",
+    "cv_social": "Sosyal medya",
+    "cv_email": "E-posta"
   },
   "en": {
     "nav_blog": "Articles",
@@ -162,6 +167,11 @@ window.TRANSLATIONS = Object.freeze({
     "ach_btk": "Web and Mobile App Development with AI",
     "ach_btk_meta": "Certificate · BTK Academy",
     "ach_btk_link": "View certificate",
-    "nf_term": "bash: cd: No such file or directory"
+    "nf_term": "bash: cd: No such file or directory",
+    "proj_inactive": "No longer involved",
+    "cv_profile": "Profile",
+    "cv_projects": "Projects",
+    "cv_social": "Social media",
+    "cv_email": "Email"
   }
 });
