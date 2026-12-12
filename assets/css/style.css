@@ -95,20 +95,25 @@ svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; s
 }
 
 /* ---------- Yerleşim ---------- */
-.layout { max-width: 1240px; margin: 0 auto; padding: 14px 20px 20px; }
+html { overscroll-behavior: none; scroll-padding-top: 104px; }
+body { overscroll-behavior: none; }
+/* Sabit üst çubuğun üstündeki boşlukta içerik görünmesin */
+body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; z-index: 99; height: 44px; background: var(--page); }
+.layout { max-width: 1240px; margin: 0 auto; padding: 96px 20px 20px; }
 .page { display: flex; flex-direction: column; min-height: calc(100vh - 110px); }
 .content { flex: 1; width: 100%; padding: 0 0 32px; }
 .topbar, .scrim { display: none; }
-.topbar .lang-switch { margin-inline-start: auto; }
-.topbar .lang-switch svg { display: none; }
+.topbar .lang { margin-inline-start: auto; }
 .drawer .theme-btn { flex-shrink: 0; margin-inline-start: 6px; }
 
 /* ---------- Üst menü çubuğu (masaüstü) ---------- */
 .drawer {
-  position: sticky; top: 12px; z-index: 50;
+  position: fixed; top: 12px; left: 50%; z-index: 100;
+  transform: translateX(-50%); width: min(1200px, calc(100% - 40px));
   display: flex; align-items: center; gap: 8px;
-  margin-bottom: 22px; padding: 8px 12px;
-  background: var(--panel); border-radius: 22px; box-shadow: var(--shadow);
+  padding: 8px 12px;
+  background: var(--panel); border-radius: 22px;
+  box-shadow: 0 0 0 1px var(--line), 0 8px 24px rgba(0, 0, 0, .12);
 }
 .drawer-head { display: flex; align-items: center; gap: 8px; padding: 0 10px 0 8px; }
 .drawer-head #closeNav { display: none; }
@@ -133,13 +138,27 @@ svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; s
 }
 .pill:hover { background: var(--pill-hover); }
 
-.drawer-head, .nav-item, .pill, .lang-switch { flex-shrink: 0; }
+.drawer-head, .nav-item, .pill, .lang { flex-shrink: 0; }
 .pill { margin-inline-start: 6px; }
-.lang-switch { display: flex; align-items: center; gap: 4px; color: var(--muted); }
-.lang-switch svg { width: 18px; height: 18px; margin: 0 2px 0 6px; }
-.lang-switch button { padding: 6px 12px; border-radius: 999px; font-size: 14px; color: var(--muted); }
-.lang-switch button:hover { background: var(--hover); }
-.lang-switch button[aria-checked="true"] { background: var(--selected); color: var(--text); font-weight: 700; }
+/* ---------- Dil menüsü (mini pencere) ---------- */
+.lang { position: relative; }
+.lang-btn[aria-expanded="true"] { background: var(--selected); }
+.lang-menu {
+  position: absolute; top: calc(100% + 8px); right: 0; z-index: 300;
+  min-width: 170px; padding: 6px;
+  background: var(--panel); border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .18);
+}
+.lang-menu button {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  width: 100%; padding: 10px 14px; border-radius: 12px; font-size: 15px; text-align: start;
+}
+.lang-menu button:hover, .lang-menu button:focus-visible { background: var(--hover); }
+:root[data-theme="dark"] .lang-menu { border: 1px solid var(--line); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .lang-menu { border: 1px solid var(--line); } }
+.lang-menu button[aria-checked="true"] { font-weight: 700; }
+.lang-menu .check { width: 18px; height: 18px; visibility: hidden; }
+.lang-menu button[aria-checked="true"] .check { visibility: visible; }
 
 /* ---------- Alt bilgi ---------- */
 .footer {
@@ -353,10 +372,13 @@ dialog .pill { margin-top: 20px; }
 @media (max-width: 1120px) {
   .topbar {
     display: flex; align-items: center; gap: 6px;
-    position: sticky; top: 0; z-index: 50;
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
     padding: 8px 10px; background: var(--page);
   }
-  .layout { padding: 4px 14px 16px; }
+  html { scroll-padding-top: 72px; }
+  body::before { display: none; }
+  .drawer { box-shadow: var(--shadow); }
+  .layout { padding: 68px 14px 16px; }
   .page { min-height: calc(100vh - 80px); }
 
   .drawer {
@@ -375,7 +397,7 @@ dialog .pill { margin-top: 20px; }
   .sep { width: auto; height: 0; margin: 10px 8px; border-left: 0; border-top: 2px dotted var(--sep); }
   .pill { min-width: 70%; margin: 22px auto 0; padding: 13px 28px; font-size: 16px; }
   .drawer-nav .nav-item svg { display: block; }
-  .drawer .lang-switch, .drawer .theme-btn { display: none; }
+  .drawer .lang, .drawer .theme-btn { display: none; }
   body.nav-open .scrim { display: block; position: fixed; inset: 0; z-index: 150; background: rgba(0, 0, 0, .45); }
 }
 

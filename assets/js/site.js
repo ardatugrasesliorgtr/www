@@ -59,13 +59,44 @@
   closeNav.addEventListener('click', closeSidebar);
   scrim.addEventListener('click', closeSidebar);
 
-  /* ---------- Dil düğmeleri ---------- */
-  document.querySelectorAll('.lang-switch [data-lang]').forEach(function (btn) {
-    btn.addEventListener('click', function () { setLang(btn.getAttribute('data-lang')); });
+  /* ---------- Dil menüsü (mini pencere) ---------- */
+  var langs = document.querySelectorAll('.lang');
+  function closeLangMenus(except) {
+    langs.forEach(function (wrap) {
+      if (wrap === except) return;
+      wrap.querySelector('.lang-menu').hidden = true;
+      wrap.querySelector('.lang-btn').setAttribute('aria-expanded', 'false');
+    });
+  }
+  langs.forEach(function (wrap) {
+    var btn = wrap.querySelector('.lang-btn');
+    var menu = wrap.querySelector('.lang-menu');
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = menu.hidden;
+      closeLangMenus(wrap);
+      menu.hidden = !open;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) {
+        var cur = menu.querySelector('[aria-checked="true"]');
+        if (cur) cur.focus();
+      }
+    });
+    menu.addEventListener('click', function (e) { e.stopPropagation(); });
+    menu.querySelectorAll('[data-lang]').forEach(function (item) {
+      item.addEventListener('click', function () {
+        setLang(item.getAttribute('data-lang'));
+        closeLangMenus();
+        btn.focus();
+      });
+    });
   });
+  document.addEventListener('click', function () { closeLangMenus(); });
 
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && body.classList.contains('nav-open')) { closeSidebar(); burger.focus(); }
+    if (e.key !== 'Escape') return;
+    closeLangMenus();
+    if (body.classList.contains('nav-open')) { closeSidebar(); burger.focus(); }
   });
 
   /* ---------- Bağış penceresi ---------- */
