@@ -102,4 +102,18 @@
     if (isNaN(end)) return;
     el.textContent = String(Math.max(0, Math.ceil((end - Date.now()) / 86400000)));
   });
+
+  /* ---------- Tema düğmesi ---------- */
+  function currentTheme() {
+    var t = document.documentElement.getAttribute('data-theme');
+    if (t) return t;
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  document.querySelectorAll('.theme-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var next = currentTheme() === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { window.localStorage.setItem('theme', next); } catch (e) { /* yok say */ }
+    });
+  });
 })();

@@ -61,7 +61,7 @@ window.TRANSLATIONS = Object.freeze({
     "j7_xda": "XDA'da bu cihaz için bir sürü ROM var.",
     "sk_title": "Yetenekler",
     "sk_os": "İşletim sistemi",
-    "sk_linux": "Linux (5 yıldan fazla deneyim)",
+    "sk_linux": "Linux tabanlı sistemler (5 yıldan fazla deneyim)",
     "sk_prog": "Programlama dilleri",
     "sk_web": "Web",
     "sk_mobile": "Mobil ve donanım",
@@ -85,7 +85,8 @@ window.TRANSLATIONS = Object.freeze({
     "cv_profile": "Profil",
     "cv_projects": "Projeler",
     "cv_social": "Sosyal medya",
-    "cv_email": "E-posta"
+    "cv_email": "E-posta",
+    "theme_toggle": "Temayı değiştir"
   },
   "en": {
     "nav_blog": "Articles",
@@ -148,7 +149,7 @@ window.TRANSLATIONS = Object.freeze({
     "j7_xda": "There are lots of ROMs for this device on XDA.",
     "sk_title": "Skills",
     "sk_os": "Operating system",
-    "sk_linux": "Linux (5+ years of experience)",
+    "sk_linux": "Linux-based systems (5+ years of experience)",
     "sk_prog": "Programming languages",
     "sk_web": "Web",
     "sk_mobile": "Mobile and hardware",
@@ -172,6 +173,7 @@ window.TRANSLATIONS = Object.freeze({
     "cv_profile": "Profile",
     "cv_projects": "Projects",
     "cv_social": "Social media",
-    "cv_email": "Email"
+    "cv_email": "Email",
+    "theme_toggle": "Toggle theme"
   }
 });
