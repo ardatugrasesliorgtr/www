@@ -32,7 +32,6 @@ window.TRANSLATIONS = Object.freeze({
     "gto_desc2": "Bu cihaz bazı Android 16 GSI'lerini de çalıştırabilir:",
     "gto_gsi_link": "XDA'daki GSI listesi",
     "ip8_warn": "Desteklenmiyor.",
-    "ip8_desc": "Jailbreak ile yaşatmaya çalıştım. Dopamine, checkra1n, TrollStore vs. kullandım ama pek hatırlamıyorum.",
     "j7_info": "Cihaz en fazla Android 16 çalıştırabilir.",
     "j7_desc": "Bu cihaz için birçok ROM var, ama en iyi çalışanlar Android 11'e kadar. Bunun üzerindekiler de çalışır, ancak hatalar olacaktır.",
     "j7_rec_title": "Kurtarma (Recovery)",
@@ -86,7 +85,12 @@ window.TRANSLATIONS = Object.freeze({
     "cv_projects": "Projeler",
     "cv_social": "Sosyal medya",
     "cv_email": "E-posta",
-    "theme_toggle": "Temayı değiştir"
+    "theme_toggle": "Temayı değiştir",
+    "ip8_ts_desc": "Aşağıdaki siteden iOS sürümünüzü seçin, adımları takip edin ve TrollStore'u yükleyin.",
+    "ip8_ts_link": "TrollStore kurulum rehberi",
+    "ip8_jb_desc": "Önerdiğim ve kullandığım jailbreak yöntemi Dopamine. Dopamine'i TrollStore üzerinden yükleyin.",
+    "ip8_ipa": "Dilerseniz IPA portlayıp desteklenmeyen uygulamaları kurmayı deneyebilirsiniz.",
+    "ip8_themes": "En yeni iOS temaları vb. için YouTube'da araştırın."
   },
   "en": {
     "nav_blog": "Articles",
@@ -120,7 +124,6 @@ window.TRANSLATIONS = Object.freeze({
     "gto_desc2": "This device can also run some Android 16 GSIs:",
     "gto_gsi_link": "GSI list on XDA",
     "ip8_warn": "Unsupported.",
-    "ip8_desc": "Tried to keep it alive with Jailbreak. Used Dopamine, checkra1n, TrollStore etc. but don't remember much.",
     "j7_info": "Device can run up to Android 16.",
     "j7_desc": "There are many ROMs for this device, but the best working ones are up to Android 11. Higher versions work too, but will have bugs.",
     "j7_rec_title": "Recovery",
@@ -174,6 +177,11 @@ window.TRANSLATIONS = Object.freeze({
     "cv_projects": "Projects",
     "cv_social": "Social media",
     "cv_email": "Email",
-    "theme_toggle": "Toggle theme"
+    "theme_toggle": "Toggle theme",
+    "ip8_ts_desc": "Select your iOS version on the site below, follow the steps and install TrollStore.",
+    "ip8_ts_link": "TrollStore installation guide",
+    "ip8_jb_desc": "The jailbreak method I recommend and use is Dopamine. Install Dopamine through TrollStore.",
+    "ip8_ipa": "If you like, you can try porting IPAs to install unsupported apps.",
+    "ip8_themes": "Search YouTube for the latest iOS themes and the like."
   }
 });
