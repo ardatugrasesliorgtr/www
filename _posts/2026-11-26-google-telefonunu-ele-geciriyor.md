@@ -9,7 +9,7 @@ nav: freeandroid
 <div class="countdown">
   <p class="countdown-lede">Telefonun senin olmaktan çıkmak üzere.</p>
   <span class="countdown-number" data-deadline="2027-01-01T00:00:00Z">{{ days }}</span>
-  <span class="countdown-label">kilitlenmeye kalan gün</span>
+  <span class="countdown-label">kilitlenmeye gün kaldı</span>
 </div>
 
 <figure class="wide">
@@ -20,7 +20,7 @@ Telefonunu sen aldın. Parasını sen ödedin. Ama yakında üzerine hangi uygul
 
 Google bunu **güvenlik bahanesi adı altında** yapıyor. Gerçekte olan şu: Senin telefonunun anahtarı Google'ın cebine giriyor.
 
-## Kısaca ne oluyor?
+## Ne Oluyor?
 
 - Bir uygulamayı yapan kişi **Google'a kimliğini vermezse**, o uygulama artık telefonuna **kurulamayacak.**
 - Bu yalnızca Play Store için değil. İnternetten indirdiğin uygulamalar da, F-Droid gibi başka mağazalardaki uygulamalar da, arkadaşının yaptığı bir uygulama da bu kurala takılacak.
@@ -34,7 +34,7 @@ Google'a kayıt olmak için uygulamayı yapan kişinin **ücret ödemesi**, **ki
 
 Türkiye'de telefondan gelen internet trafiğinin **yaklaşık %74'ü** Android'den geliyor. Yani bu, neredeyse hepimizi ilgilendiriyor.
 
-## Google "İstersen yine kurarsın" diyor. Gerçekten öyle mi?
+## Google "İstersen yine kurarsın" Diyor. Gerçekten Öyle Mi?
 
 Google, kayıtlı olmayan bir uygulamayı kurmak isteyenler için bir yol bıraktığını söylüyor. Ama bu yol bilerek **o kadar zor** yapılmış ki neredeyse kimse kullanamayacak:
 
@@ -51,13 +51,13 @@ Google, kayıtlı olmayan bir uygulamayı kurmak isteyenler için bir yol bırak
 
 Kendi telefonuna uygulama kurmak için kimseden izin almak zorunda olmamalısın.
 
-## "Ama bu güvenlik için" diyorlar
+## "Ama bu güvenlik için" Diyorlar
 
 Bu bir bahane. Kimlik istemek bir uygulamayı güvenli yapmaz. Kötü niyetli biri de kayıt olabilir. F-Droid'in hatırlattığı gibi, Google Play'in kendisinde bile defalarca zararlı uygulama çıktı.
 
 Bilgisayarına program kurarken kimseden izin almıyorsun. **Telefon da senin cihazın.**
 
-## Kimi etkiliyor?
+## Kimi Etkiliyor?
 
 <div class="impact-cards">
 <div class="impact-card">
@@ -65,16 +65,16 @@ Bilgisayarına program kurarken kimseden izin almıyorsun. **Telefon da senin ci
 <p>Android'i özgür olduğu için seçtin. Artık sadece Google'ın izin verdiği uygulamaları kurabileceksin.</p>
 </div>
 <div class="impact-card dev">
-<h3>Uygulama yapanları</h3>
-<p>Bir öğrencinin ilk uygulaması bile Google'a kimlik vermeden kimsenin telefonuna kurulamayacak.</p>
+<h3>Geliştiricileri</h3>
+<p>Bir öğrencinin/geliştiricinin ilk uygulaması bile Google'dan izin almadan kimsenin telefonuna kurulamayacak.</p>
 </div>
 <div class="impact-card gov">
 <h3>Hepimizi</h3>
-<p>Hangi uygulamanın yaşayacağına tek bir yabancı şirket karar verecek.</p>
+<p>Hangi uygulamanın yaşayacağına tek bir yabancı şirket kendi kafasına göre karar verecek.</p>
 </div>
 </div>
 
-## Şimdiye kadar neler oldu?
+## Şimdiye Kadar Neler Oldu?
 
 <figure>
   <img src="../assets/img/yazilar/freeandroid/takvim.svg" alt="Ağustos 2025: plan duyuruldu. 8 Ocak 2026: Rekabet Kurulu soruşturma açtı. Şubat 2026: açık mektup. 19 Mart 2026: izinli kurma yolu açıklandı. 30 Eylül 2026: ilk aşama dört ülkede başladı. 1 Ocak 2027: kilitlenme." width="900" height="610" loading="lazy">
@@ -82,7 +82,7 @@ Bilgisayarına program kurarken kimseden izin almıyorsun. **Telefon da senin ci
 
 En önemli gelişme Türkiye'den: **Rekabet Kurulu, 8 Ocak 2026'da Google hakkında soruşturma açtı ve bu konu da soruşturmanın içinde.** Yani dosya açık ve sesimizi duyurmanın tam zamanı.
 
-## Kim ne diyor?
+## Kim Ne Diyor?
 
 <div class="quote">
 <p>"Bu kural yürürlüğe girerse F-Droid'i ve diğer özgür uygulama kaynaklarını bugün bildiğimiz hâliyle bitirecek."</p>
@@ -99,13 +99,13 @@ En önemli gelişme Türkiye'den: **Rekabet Kurulu, 8 Ocak 2026'da Google hakkı
 
 <p class="source-note">Alıntılar İngilizceden çevrilmiştir.</p>
 
-## Şikâyet işe yarar mı?
+## Şikâyet İşe Yarar Mı?
 
 Evet. Rekabet Kurulu 2018'de Android yüzünden Google'a **yaklaşık 93 milyon TL** ceza kesti. Bugün de soruşturma açık. Senin şikâyetin, bu kuralın Türkiye'de gerçek insanları etkilediğini resmî olarak kayda geçiriyor.
 
-**Kural gelmeden ses çıkarmazsak sonra çok geç olacak.**
+<p><strong>Sadece <u>benim şikâyetimle mi duracak</u> deme. Herkes imzalıyor; damlaya damlaya göl olur.</strong></p>
 
-## 5 dakikada Rekabet Kurumu'na şikâyet et
+## 5 Dakikada Rekabet Kurumu'na Şikâyet Et
 
 İhtiyacın olan tek şey **e-Devlet şifren.** Ücretsiz. İstersen adın gizli kalıyor.
 
