@@ -71,7 +71,7 @@ svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; s
 /* ---------- Yerleşim ---------- */
 .layout { max-width: 1240px; margin: 0 auto; padding: 14px 20px 20px; }
 .page { display: flex; flex-direction: column; min-height: calc(100vh - 110px); }
-.content { flex: 1; width: 100%; max-width: 820px; margin: 0 auto; padding: 0 0 32px; }
+.content { flex: 1; width: 100%; padding: 0 0 32px; }
 .topbar, .scrim { display: none; }
 
 /* ---------- Üst menü çubuğu (masaüstü) ---------- */
@@ -84,7 +84,7 @@ svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; s
 .drawer-head { display: flex; align-items: center; gap: 8px; padding: 0 10px 0 8px; }
 .drawer-head #closeNav { display: none; }
 
-.drawer-nav { display: flex; align-items: center; justify-content: center; gap: 2px; flex: 1; min-width: 0; }
+.drawer-nav { display: flex; align-items: center; justify-content: flex-start; gap: 2px; flex: 1; min-width: 0; }
 .nav-item {
   display: flex; align-items: center; gap: 10px;
   min-height: 44px; padding: 0 14px; border-radius: 14px;
@@ -94,8 +94,6 @@ svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; s
 .nav-item:hover { background: var(--hover); }
 .nav-item[aria-current="page"] { background: var(--selected); font-weight: 700; }
 .nav-item .label { min-width: 0; }
-.count { color: var(--muted); font-size: 14px; font-weight: 400; }
-.nav-free .label { color: var(--green); font-weight: 700; }
 
 .sep { width: 0; height: 24px; margin: 0 6px; border: 0; border-left: 2px dotted var(--sep); }
 
@@ -117,7 +115,7 @@ svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; s
 /* ---------- Alt bilgi ---------- */
 .footer {
   display: flex; align-items: center; justify-content: space-between; gap: 12px 24px;
-  width: 100%; max-width: 820px; margin: 0 auto; padding: 14px 4px 4px;
+  width: 100%; padding: 14px 4px 4px;
   color: var(--muted); font-size: 14px;
 }
 .verse { margin: 0; }
@@ -165,11 +163,14 @@ a.row:hover { background: var(--hover); }
 .back svg { width: 18px; height: 18px; }
 
 /* ---------- Ana sayfa ---------- */
-.hero { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 40px 28px 34px; text-align: center; background: var(--panel); border-radius: var(--radius); box-shadow: var(--shadow); }
+.hero { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 28px; row-gap: 8px; align-items: center; padding: 32px; background: var(--panel); border-radius: var(--radius); box-shadow: var(--shadow); }
+.hero .avatar { grid-row: 1 / 3; }
+.hero h1 { align-self: end; }
+.hero p { align-self: start; }
 .avatar { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; }
 .hero h1 { margin: 0; font-size: 30px; font-weight: 700; }
-.hero p { margin: 0; max-width: 560px; color: var(--muted); }
-.recent-empty { margin: 0; padding: 20px; color: var(--muted); text-align: center; }
+.hero p { margin: 0; max-width: 760px; color: var(--muted); }
+.recent-empty { margin: 0; padding: 20px; color: var(--muted); }
 
 /* ---------- Hakkımda (dijital CV) ---------- */
 .cv {
@@ -229,12 +230,13 @@ a.row:hover { background: var(--hover); }
 .tips li + li { margin-top: 4px; }
 
 /* ---------- Yazılar ---------- */
-.empty { padding: 40px 24px; text-align: center; }
+.empty { padding: 28px 24px; }
 .empty .icon-wrap { display: inline-grid; place-items: center; width: 56px; height: 56px; margin-bottom: 12px; border-radius: 50%; background: var(--hover); color: var(--muted); }
 .empty h2 { margin: 0 0 4px; font-size: 20px; font-weight: 700; }
 .empty p { margin: 0; color: var(--muted); }
 
 .post { padding: 28px 30px 32px; background: var(--panel); border-radius: var(--radius); box-shadow: var(--shadow); }
+.post-head, .post .prose { max-width: 860px; }
 .post-head { margin-bottom: 22px; }
 .post-head h1 { margin: 0 0 6px; font-size: 30px; font-weight: 700; line-height: 1.25; }
 .post-head time { color: var(--muted); font-size: 14px; }
@@ -250,13 +252,13 @@ a.row:hover { background: var(--hover); }
 .prose hr { height: 0; margin: 2em 0; border: 0; border-top: 2px dotted var(--line); }
 .prose figure { margin: 22px 0; }
 .prose figure img { width: 100%; height: auto; border-radius: var(--radius-sm); }
-.prose figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; text-align: center; }
+.prose figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; }
 .prose blockquote, .quote, .trapdoor, .template, .impact-card { background: var(--hover); border-radius: var(--radius-sm); }
 .prose blockquote { padding: 12px 18px; }
 
 .countdown {
   display: flex; flex-direction: column; align-items: center; gap: 2px;
-  max-width: 360px; margin: 0 auto 24px; padding: 22px 28px;
+  width: fit-content; min-width: 300px; margin: 0 0 24px; padding: 22px 28px;
   border-radius: var(--radius); background: var(--red); color: #fff; text-align: center;
 }
 .countdown-lede { margin: 0 0 6px; font-size: 15px; font-weight: 600; }
@@ -283,12 +285,12 @@ a.row:hover { background: var(--hover); }
 .copy-btn { padding: 8px 18px; border-radius: 999px; background: var(--pill); font-size: 14px; font-weight: 700; }
 .copy-btn:hover { background: var(--pill-hover); }
 
-.closing { text-align: center; padding: 10px 0 4px; }
+.closing { padding: 10px 0 4px; }
 .prose .closing p { margin: 0 0 2px; font-size: 22px; font-weight: 700; line-height: 1.35; }
 .source-note { color: var(--muted); font-size: 14px; }
 
 /* ---------- 404 ---------- */
-.nf { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 40px 24px; text-align: center; background: var(--panel); border-radius: var(--radius); box-shadow: var(--shadow); }
+.nf { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 32px; background: var(--panel); border-radius: var(--radius); box-shadow: var(--shadow); }
 .nf-code { margin: 0; font-size: 96px; font-weight: 800; line-height: 1; }
 .nf-term {
   width: 100%; max-width: 460px; padding: 12px 16px; text-align: start;
@@ -300,7 +302,7 @@ a.row:hover { background: var(--hover); }
 .nf-cursor { display: none; }
 .nf h1 { margin: 6px 0 0; font-size: 24px; font-weight: 700; }
 .nf p:not(.nf-code) { margin: 0; color: var(--muted); }
-.nf-actions { justify-content: center; margin-top: 6px; }
+.nf-actions { margin-top: 6px; }
 
 /* ---------- Bağış penceresi ---------- */
 dialog {
@@ -356,11 +358,11 @@ dialog .pill { margin-top: 20px; }
   .detail { flex-direction: column; align-items: stretch; }
   .detail-img { width: 100%; max-height: 260px; }
   .post { padding: 22px 18px 26px; }
+  .hero { grid-template-columns: 1fr; padding: 24px 20px; }
+  .hero .avatar { grid-row: auto; width: 96px; height: 96px; }
   .posts .row { flex-direction: column; gap: 4px; }
   .posts .date { padding-top: 0; }
   .cv { grid-template-columns: 1fr; }
-  .cv-side { padding: 26px 20px; text-align: center; }
-  .cv-side .cv-photo { margin: 0 auto; }
-  .cv-side .cv-title, .cv-side .cv-list { text-align: start; }
+  .cv-side { padding: 26px 20px; }
   .cv-main { padding: 26px 20px 28px; }
 }
