@@ -33,8 +33,8 @@
 <div class="layout">
   <aside class="drawer" id="sidebar">
     <div class="drawer-head">
-      <button class="icon-btn" id="closeNav" type="button" aria-label="Menüyü kapat" data-i18n-label="menu_close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       <a class="brand" href="{{ page.root }}index.html">ATS</a>
+      <button class="icon-btn" id="closeNav" type="button" aria-label="Menüyü kapat" data-i18n-label="menu_close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     </div>
     <nav class="drawer-nav">
       <a class="nav-item" href="{{ page.root }}index.html"{% if page.nav == "index" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/></svg><span class="label" data-i18n="nav_home">Ana sayfa</span></a>
@@ -43,8 +43,8 @@
       <hr class="sep">
       <a class="nav-item" href="{{ page.root }}projelerim.html"{% if page.nav == "projelerim" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg><span class="label" data-i18n="nav_projects">Projelerim</span></a>
       <a class="nav-item" href="{{ page.root }}cihazlarim.html"{% if page.nav == "cihazlarim" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="12" height="9" rx="1.5"/><path d="M7 20h4"/><path d="M9 13v7"/><rect x="17" y="9" width="4.5" height="8" rx="1"/></svg><span class="label" data-i18n="nav_devices">Cihazlarım</span></a>
+      <button class="nav-item" id="donateBtn" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.1 2 4.5 5.6 4c2.1-.3 4 .8 6.4 3.3C14.4 4.8 16.3 3.7 18.4 4c3.6.5 5.2 4.1 3.6 7.7C19.5 16.4 12 21 12 21Z"/></svg><span class="label" data-i18n="nav_donate">Bağış</span></button>
     </nav>
-    <button class="pill" id="donateBtn" type="button" aria-haspopup="dialog" data-i18n="nav_donate">Bağış</button>
     <button class="icon-btn theme-btn" type="button" aria-label="Temayı değiştir" data-i18n-label="theme_toggle"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
     <div class="lang">
       <button class="icon-btn lang-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="Dil seç" data-i18n-label="lang_choose"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.7 3.8 6 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-6-3.8-9s1.3-6.3 3.8-9Z"/></svg></button>
@@ -63,7 +63,7 @@
     <footer class="footer">
       <p class="verse"><span data-i18n="quran_text">Biz sizi Allah rızası için doyuruyoruz; sizden ne bir karşılık ne de bir teşekkür bekliyoruz.</span> <cite data-i18n="quran_ref">Kur&#x27;an 76:9</cite></p>
       <div class="socials">
-        <a class="social" href="https://instagram.com/ardatugrasesliorgtr" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg></a>
+        <a class="social" href="https://instagram.com/ardatugrasesli" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg></a>
         <a class="social" href="https://youtube.com/@ardatugrasesli" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="6" width="19" height="12" rx="4"/><path d="m10.5 9.5 5 2.5-5 2.5v-5Z"/></svg></a>
         <a class="social" href="https://github.com/ardatugrasesliorgtr" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
       </div>
